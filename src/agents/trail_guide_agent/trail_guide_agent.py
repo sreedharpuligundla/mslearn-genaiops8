@@ -25,9 +25,5 @@ agent = project_client.agents.create_version(
         instructions=instructions,
     ),
 )
-<<<<<<< HEAD
-print(f"Agent created (id: {agent.id}, name: {agent.name}, version: {agent.version})")
-=======
 print(f"Agent created (id: {agent.id}, name: {agent.name}, version: {agent.version})")
 print(f"Done")
->>>>>>> 9c34664 (Deploy trail guide agent V1)
